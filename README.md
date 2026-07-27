@@ -33,9 +33,10 @@ This repository documents a public learning journey focused on:
 - [x] Create GitHub Account
 - [x] Configure GitHub Profile
 - [x] Create First Repository
-- [ ] Learn Git Fundamentals
-- [ ] Master Markdown
-- [ ] Learn Python
+- [x] Learn Git Fundamentals
+- [x] Master Markdown
+- [x] Learn Python Foundations
+- [ ] Build Python Projects
 - [ ] Learn Web Development
 - [ ] Learn AI Engineering
 - [ ] Build Real AI Projects
